@@ -86,5 +86,5 @@ Spotify ses özelliklerini içeren bir CSV dosyası kullanılmaktadır. Temizlem
 ---
 
 <p align="center">
-  Bir veri bilimi öğrencisinin müziğe duyduğu sevgiyle yapıldı 🎧
+  Bir mühendislik öğrencisinin müziğe duyduğu sevgiyle yapıldı 🎧
 </p>
